@@ -10,6 +10,7 @@ Most of the graph below is private company work. Here is what it adds up to.
 
 ### Public pieces of that work
 
+- [readychatai.com](https://readychatai.com)
 - [opentranscription.io](https://opentranscription.io), the live product
 - [OpenTranscription/skills](https://github.com/OpenTranscription/skills), the agent skill, CLI and SDK (MIT). The commits are under my work account, `manu-rcai`.
 - [`@opentranscription/cli`](https://www.npmjs.com/package/@opentranscription/cli) and [`@opentranscription/sdk`](https://www.npmjs.com/package/@opentranscription/sdk) on npm, [`opentranscription`](https://pypi.org/project/opentranscription/) on PyPI
