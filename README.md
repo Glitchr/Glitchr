@@ -2,7 +2,7 @@
 
 Full-stack and AI engineer working in TypeScript, Python and Postgres. Remote from Venezuela (UTC-4), English C2.
 
-Most of the graph above is private company work. Here is what it adds up to.
+Most of the graph below is private company work. Here is what it adds up to.
 
 **Tellex Group, 2025 to now.** I'm the only engineer on the lead pipeline and reporting dashboard for 80+ US car dealerships, about 30,000 leads a month. GoHighLevel webhooks queue into pgmq and move through bronze, silver and gold layers into 140+ Postgres functions behind a React app. Recent work cut the heaviest report from 12.6s to 2.8s with zero differing rows on production, took a client portal live with six dealers, and made a LangGraph SMS agent safe to run on OpenAI, Claude or Gemini.
 
